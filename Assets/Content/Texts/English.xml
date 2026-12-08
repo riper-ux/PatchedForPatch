@@ -1,17 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <infotexts language="English" nowhitespace="false" translatedname="English">
-    <!-- Sample Client Setting -->
-    <MyModName.SampleSettingClient.DisplayName>Sample Client Setting</MyModName.SampleSettingClient.DisplayName>
-    <MyModName.SampleSettingClient.DisplayCategory>Sample</MyModName.SampleSettingClient.DisplayCategory>
-    <MyModName.SampleSettingClient.Tooltip>Sample tooltip!</MyModName.SampleSettingClient.Tooltip>
+    <entityname.pomegrenadeextractfast>Xenobiotic Regenerator "Red Spectrum"</entityname.pomegrenadeextractfast>
+    <entitydescription.pomegrenadeextractfast>Highly concentrated stabilized extract of the explosive pomegranate. Triggers accelerated tissue regeneration, yet carries a risk of acute hypoxic syndrome.</entitydescription.pomegrenadeextractfast>
 
-    <!-- Sample Server Setting -->
-    <MyModName.SampleSettingServer.DisplayName>Sample Server Setting</MyModName.SampleSettingServer.DisplayName>
-    <MyModName.SampleSettingServer.DisplayCategory>Sample</MyModName.SampleSettingServer.DisplayCategory>
-    <MyModName.SampleSettingServer.Tooltip>Sample tooltip!</MyModName.SampleSettingServer.Tooltip>
+    <entityname.pomegrenadeextractveryfast>Emergency Cellular Reparation Agent</entityname.pomegrenadeextractveryfast>
+    <entitydescription.pomegrenadeextractveryfast>Experimental bioactive compound. Ensures instantaneous wound closure, but induces critical oxygen depletion in the circulatory system.</entitydescription.pomegrenadeextractveryfast>
 
-    <!-- Sample Shared Setting -->
-    <MyModName.SampleSettingShared.DisplayName>Sample Shared Setting</MyModName.SampleSettingShared.DisplayName>
-    <MyModName.SampleSettingShared.DisplayCategory>Sample</MyModName.SampleSettingShared.DisplayCategory>
-    <MyModName.SampleSettingShared.Tooltip>Sample tooltip!</MyModName.SampleSettingShared.Tooltip>
+    <entityname.uniregenbooster>Regeneration Booster "Afterburn-M"</entityname.uniregenbooster>
+    <entitydescription.uniregenbooster>Emergency metabolic accelerator affecting muscle fibers and epithelial tissue. Side effects include lethal hypoxia and temporary neuromuscular blockade.</entitydescription.uniregenbooster>
 </infotexts>

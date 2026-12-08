@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+    <Override>
+        <Item name="" identifier="ek_laserrifle_mag" aliases="laser rifle mag,laserrifle mag" scale="0.35" subcategory="Ek_Definitive_Edition" category="Weapon" cargocontaineridentifier="metalcrate" tags="smallitem,eklaserrifleammo,handheldammo,ekammo,mobilebattery,loadable" impactsoundtag="impact_metal_light" maxstacksize="4" maxstacksizecharacterinventory="2">
+            <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+            <Price baseprice="120" sold="false" displaynonempty="true" minleveldifficulty="40">
+                <Price storeidentifier="merchantoutpost" multiplier="1.25" />
+                <Price storeidentifier="merchantcity" multiplier="1.1" />
+                <Price storeidentifier="merchantresearch" multiplier="0.9" />
+                <Price storeidentifier="merchantmilitary" multiplier="1" />
+                <Price storeidentifier="merchantmine" multiplier="1.25" />
+                <Price storeidentifier="merchantarmory" multiplier="1.2" />
+            </Price>
+            <Deconstruct time="10">
+                <Item identifier="fpgacircuit" />
+            </Deconstruct>
+            <Fabricate suitablefabricators="fabricator" requiredtime="30" requiresrecipe="true">
+                <RequiredSkill identifier="electrical" level="70" />
+                <RequiredItem identifier="lithium" amount="2" />
+                <RequiredItem identifier="calcium" amount="2" />
+                <RequiredItem identifier="aluminium" amount="2" />
+                <RequiredItem identifier="fpgacircuit" />
+            </Fabricate>
+            <Fabricate suitablefabricators="fabricator" requiredtime="20" displayname="recycleitem" requiresrecipe="true">
+                <RequiredSkill identifier="electrical" level="70" />
+                <RequiredItem identifier="lithium" amount="2" />
+                <RequiredItem identifier="calcium" />
+                <RequiredItem identifier="ek_laserrifle_mag" mincondition="0.0" maxcondition="0.1" usecondition="false" />
+            </Fabricate>
+            <Sprite texture="%ModDir%/Items/Weapons/Images/weapons_ek.png" depth="0.56" sourcerect="688,1232,64,64" origin="0.5,0.5" />
+            <ContainedSprite name="Laser Rifle Mag" allowedcontainertags="weapon" texture="%ModDir%/Items/Weapons/Images/weapons_ek.png" depth="0.56" sourcerect="688,1232,64,64" />
+            <Body width="48" height="60" density="50" />
+            <Holdable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" holdangle="-5" aimable="false" msg="ItemMsgPickUpSelect" canBeCombined="true" />
+            <ItemContainer autofill="False" hideitems="true" capacity="1" maxstacksize="1" SpawnWithId="ek_laserrifle_round" removecontaineditemsondeconstruct="true" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" containedstateindicatorstyle="battery">
+                <Containable identifiers="ek_laserrifle_round" />
+                <StatusEffect type="OnUse" target="This" condition="-4.0" disabledeltatime="true">
+                    <SpawnItem identifiers="ek_laserrifle_round" spawnposition="ThisInventory" />
+                </StatusEffect>
+            </ItemContainer>
+        </Item>
+    </Override>
+    <Item name="RTG" identifier="lk_nucmobilebattery" category="Equipment,Electrical" maxstacksize="8" tags="mediumitem" scale="0.5" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_light">
+        <Upgrade gameversion="0.10.0.0" scale="0.5"/>
+        <Price baseprice="0" sold="false">
+            <Price storeidentifier="merchantoutpost" multiplier="0.9" minavailable="5"/>
+            <Price storeidentifier="merchantcity" minavailable="4"/>
+            <Price storeidentifier="merchantresearch" multiplier="1.2" />
+            <Price storeidentifier="merchantmilitary" multiplier="1.1" />
+            <Price storeidentifier="merchantmine" minavailable="6"/>
+            <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="6" />
+        </Price>
+        <Fabricate suitablefabricators="fabricator" requiredtime="10">
+            <RequiredSkill identifier="electrical" level="25" />
+            <RequiredItem identifier="zinc" amount="2" />
+            <RequiredItem identifier="lithium" />
+        </Fabricate>
+        <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="832,0,64,64" origin="0.5,0.5" />
+        <Sprite texture="signalcomp.png" sourcerect="971,1,34,21" depth="0.55" />
+        <Body width="32" height="20" density="30" />
+        <Holdable slots="Any,RightHand,LeftHand" msg="ItemMsgPickUpSelect" />
+        <Quality>
+            <QualityStat stattype="Condition" value="0.1"/>
+        </Quality>
+        <ItemContainer capacity="0" maxstacksize="0" hideitems="true">
+            <Containable items="none" />
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="reactorfuel" />
+            </SubContainer>
+        </ItemContainer>
+    </Item>
+    <Item name="" identifier="pomegrenadeextractfast" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,syringe" description="" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+        <Upgrade gameversion="0.10.0.0" scale="0.5" />
+        <Price baseprice="0" minavailable="4" sold="false">
+            <Price storeidentifier="merchantoutpost" sold="false" />
+            <Price storeidentifier="merchantcity" multiplier="1.2" />
+            <Price storeidentifier="merchantresearch" multiplier="0.9" />
+            <Price storeidentifier="merchantmilitary" multiplier="1.2" />
+            <Price storeidentifier="merchantmine" multiplier="0.75" />
+        </Price>
+        <Fabricate suitablefabricators="medicalfabricator" requiredtime="30">
+            <RequiredSkill identifier="medical" level="50" />
+            <Item identifier="pomegrenadeextract" amount="3" />
+        </Fabricate>
+        <Deconstruct time="30">
+            <Item identifier="pomegrenadeextract" amount="2" />
+        </Deconstruct>
+        <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="0,384,64,64" origin="0.5,0.5" />
+        <Sprite texture="Medicines.png" sourcerect="228,379,37,69" depth="0.6" origin="0.5,0.5" />
+        <Body width="35" height="65" density="10.2" waterdragcoefficient="1" />
+        <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+            <RequiredSkill identifier="medical" level="60" />
+            <StatusEffect type="OnSuccess" target="This" Condition="-100.0" setvalue="true" />
+            <StatusEffect type="OnFailure" target="This" Condition="-100.0" setvalue="true" />
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="1">
+                <Affliction identifier="oxygenlow" amount="60" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="5">
+                <ReduceAffliction type="damage" amount="5.25" />
+                <ReduceAffliction type="burn" amount="5.25" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="2">
+                <Affliction identifier="oxygenlow" amount="60" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="10">
+                <ReduceAffliction type="damage" amount="1.3125" />
+                <ReduceAffliction type="burn" amount="1.3125" />
+            </StatusEffect>
+            <StatusEffect type="OnSuccess" target="UseTarget">
+                <Conditional entitytype="eq Character"/>
+                <Sound file="Content/Items/Medical/Syringe.ogg" range="500" />
+            </StatusEffect>
+            <StatusEffect type="OnFailure" target="UseTarget">
+                <Conditional entitytype="eq Character"/>
+                <Sound file="Content/Items/Medical/Syringe.ogg" range="500" />
+            </StatusEffect>
+            <StatusEffect type="OnImpact" target="UseTarget" multiplyafflictionsbymaxvitality="true" AllowWhenBroken="true">
+                <Affliction identifier="stun" amount="0.1" />
+            </StatusEffect>
+            <!-- Remove the item when fully used -->
+            <StatusEffect type="OnBroken" target="This">
+                <Remove />
+            </StatusEffect>
+        </MeleeWeapon>
+        <Projectile characterusable="false" launchimpulse="18.0" sticktocharacters="true" launchrotation="-90" inheritstatuseffectsfrom="MeleeWeapon" inheritrequiredskillsfrom="MeleeWeapon" />
+        <SkillRequirementHint identifier="medical" level="60" />
+    </Item>
+    <Item name="" identifier="pomegrenadeextractveryfast" category="Medical" maxstacksize="16" maxstacksizecharacterinventory="4" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,syringe" description="" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+        <Upgrade gameversion="0.10.0.0" scale="0.5" />
+        <Price baseprice="0" minavailable="4" sold="false">
+            <Price storeidentifier="merchantoutpost" sold="false" />
+            <Price storeidentifier="merchantcity" multiplier="1.2" />
+            <Price storeidentifier="merchantresearch" multiplier="0.9" />
+            <Price storeidentifier="merchantmilitary" multiplier="1.2" />
+            <Price storeidentifier="merchantmine" multiplier="0.75" />
+        </Price>
+        <Fabricate suitablefabricators="medicalfabricator" requiredtime="60">
+            <RequiredSkill identifier="medical" level="70" />
+            <Item identifier="pomegrenadeextractfast" amount="3" />
+            <Item identifier="antidama1" />
+        </Fabricate>
+        <Deconstruct time="30">
+            <Item identifier="pomegrenadeextractfast" amount="2" />
+        </Deconstruct>
+        <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="0,384,64,64" origin="0.5,0.5" />
+        <Sprite texture="Medicines.png" sourcerect="228,379,37,69" depth="0.6" origin="0.5,0.5" />
+        <Body width="35" height="65" density="10.2" waterdragcoefficient="1" />
+        <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+            <RequiredSkill identifier="medical" level="80" />
+            <StatusEffect type="OnSuccess" target="This" Condition="-100.0" setvalue="true" />
+            <StatusEffect type="OnFailure" target="This" Condition="-100.0" setvalue="true" />
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="3">
+                <Affliction identifier="oxygenlow" amount="60" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="2.5">
+                <ReduceAffliction type="damage" amount="31.5" />
+                <ReduceAffliction type="burn" amount="31.5" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="6">
+                <Affliction identifier="oxygenlow" amount="60" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="5">
+                <ReduceAffliction type="damage" amount="7.875" />
+                <ReduceAffliction type="burn" amount="7.875" />
+            </StatusEffect>
+            <StatusEffect type="OnSuccess" target="UseTarget">
+                <Conditional entitytype="eq Character"/>
+                <Sound file="Content/Items/Medical/Syringe.ogg" range="500" />
+            </StatusEffect>
+            <StatusEffect type="OnFailure" target="UseTarget">
+                <Conditional entitytype="eq Character"/>
+                <Sound file="Content/Items/Medical/Syringe.ogg" range="500" />
+            </StatusEffect>
+            <StatusEffect type="OnImpact" target="UseTarget" multiplyafflictionsbymaxvitality="true" AllowWhenBroken="true">
+                <Affliction identifier="stun" amount="0.1" />
+            </StatusEffect>
+            <!-- Remove the item when fully used -->
+            <StatusEffect type="OnBroken" target="This">
+                <Remove />
+            </StatusEffect>
+        </MeleeWeapon>
+        <Projectile characterusable="false" launchimpulse="18.0" sticktocharacters="true" launchrotation="-90" inheritstatuseffectsfrom="MeleeWeapon" inheritrequiredskillsfrom="MeleeWeapon" />
+        <SkillRequirementHint identifier="medical" level="80" />
+    </Item>
+    <Item name="" identifier="uniregenbooster" category="Medical" maxstacksize="8" maxstacksizecharacterinventory="2" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,syringe" description="" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+        <Upgrade gameversion="0.10.0.0" scale="0.5" />
+        <Price baseprice="0" minavailable="4" sold="false">
+            <Price storeidentifier="merchantoutpost" sold="false" />
+            <Price storeidentifier="merchantcity" multiplier="1.2" />
+            <Price storeidentifier="merchantresearch" multiplier="0.9" />
+            <Price storeidentifier="merchantmilitary" multiplier="1.2" />
+            <Price storeidentifier="merchantmine" multiplier="0.75" />
+        </Price>
+        <Fabricate suitablefabricators="medicalfabricator" requiredtime="120">
+            <RequiredSkill identifier="medical" level="120" />
+            <Item identifier="pomegrenadeextractveryfast" amount="2" />
+            <Item identifier="meth" />
+            <Item identifier="deusizine" />
+            <Item identifier="stabilozine" />
+        </Fabricate>
+        <Deconstruct time="30">
+            <Item identifier="pomegrenadeextractveryfast" amount="1" />
+        </Deconstruct>
+        <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="0,384,64,64" origin="0.5,0.5" />
+        <Sprite texture="Medicines.png" sourcerect="228,379,37,69" depth="0.6" origin="0.5,0.5" />
+        <Body width="35" height="65" density="10.2" waterdragcoefficient="1" />
+        <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+            <RequiredSkill identifier="medical" level="100" />
+            <StatusEffect type="OnSuccess" target="This" Condition="-100.0" setvalue="true" />
+            <StatusEffect type="OnFailure" target="This" Condition="-100.0" setvalue="true" />
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="5">
+                <ReduceAffliction type="damage" amount="31.5" />
+                <ReduceAffliction type="burn" amount="31.5" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="20" delay="1">
+                <ReduceAffliction type="damage" amount="3" />
+                <ReduceAffliction identifier="bloodloss" amount="2.5" />
+                <ReduceAffliction identifier="bleeding" amount="1" />
+                <ReduceAffliction identifier="internaldamage" amount="1" />
+                <ReduceAffliction identifier="infection" amount="1.25" />
+                <ReduceAffliction identifier="stun" amount="0.3" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="30.0">
+                <ReduceAffliction identifier="oxygenlow" amount="3" />
+                <ReduceAffliction identifier="stun" amount="0.75" />
+                <ReduceAffliction identifier="chemwithdrawal" amount="3" />
+            </StatusEffect>
+            <StatusEffect type="OnSuccess" target="UseTarget" disabledeltatime="true">
+                <Affliction identifier="haste" amount="420" />
+            </StatusEffect>
+            <StatusEffect type="OnSuccess" target="UseTarget" disabledeltatime="true">
+                <Affliction identifier="strengthen" amount="200" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="30" delay="120">
+                <Affliction identifier="stun" amount="2" />
+            </StatusEffect>
+            <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="30" delay="120">
+                <Affliction identifier="oxygenlow" amount="30" />
+                <Affliction identifier="chemaddiction" amount="1" />
+            </StatusEffect>
+            <StatusEffect type="OnSuccess" target="UseTarget">
+                <Conditional entitytype="eq Character"/>
+                <Sound file="Content/Items/Medical/Syringe.ogg" range="500" />
+            </StatusEffect>
+            <StatusEffect type="OnFailure" target="UseTarget">
+                <Conditional entitytype="eq Character"/>
+                <Sound file="Content/Items/Medical/Syringe.ogg" range="500" />
+            </StatusEffect>
+            <StatusEffect type="OnImpact" target="UseTarget" multiplyafflictionsbymaxvitality="true" AllowWhenBroken="true">
+                <Affliction identifier="stun" amount="0.1" />
+            </StatusEffect>
+            <!-- Remove the item when fully used -->
+            <StatusEffect type="OnBroken" target="This">
+                <Remove />
+            </StatusEffect>
+        </MeleeWeapon>
+        <Projectile characterusable="false" launchimpulse="18.0" sticktocharacters="true" launchrotation="-90" inheritstatuseffectsfrom="MeleeWeapon" inheritrequiredskillsfrom="MeleeWeapon" />
+        <SkillRequirementHint identifier="medical" level="100" />
+    </Item>
+    <Item name="Hydroponics FASTED" description="Used for growing plants and obtaining plant products in automatic mode, but requiring energy for operation, can be installed anywhere" identifier="plantfabricatorfast" tags="plantfabricator,donttakeitems,dontsellitems" category="Machine" linkable="true" allowedlinks="locker" scale="0.5" damagedbyexplosions="false">
+        <Price baseprice="150" sold="false" minleveldifficulty="25">
+            <Price storeidentifier="merchantoutpost" multiplier="1.3" sold="true" maxavailable="1" />
+            <Price storeidentifier="merchantcity" multiplier="1.2" sold="true" maxavailable="1" />
+            <Price storeidentifier="merchantresearch" multiplier="1.1" sold="true" maxavailable="1" />
+            <Price storeidentifier="merchantmilitary" multiplier="0.9" sold="true" maxavailable="2" />
+            <Price storeidentifier="merchantmine" multiplier="1" sold="true" maxavailable="1" />
+            <Price storeidentifier="merchantengineering" multiplier="0.8" sold="true" maxavailable="3" />
+        </Price>
+        <Fabricate suitablefabricators="fabricator" requiredtime="15">
+            <RequiredSkill identifier="electrical" level="40" />
+            <RequiredSkill identifier="mechanical" level="50" />
+            <RequiredItem identifier="plantfabricator" amount="5" />
+        </Fabricate>
+        <Deconstruct time="20">
+            <Item identifier="plantfabricator" amount="5" />
+        </Deconstruct>
+        <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="256,960,64,64" origin="0.5,0.45" />
+        <Sprite texture="%ModDir%/plantpot.png" sourcerect="0,0,108,180" depth="0.6" canflipx="false" />
+        <DecorativeSprite texture="Content/Items/Gardening/GrowablePlants_Temp.png" sourcerect="256,0,256,256" scale="0.43" depth="0.62" offset="3,40" />
+        <LightComponent range="20.0" lightcolor="255,255,255,0" powerconsumption="1" IsOn="true" castshadows="false" alphablend="false" allowingameediting="true">
+            <sprite texture="%ModDir%/plantpotlight.png" depth="0.61" sourcerect="0,0,108,180" alpha="1.0" />
+        </LightComponent>
+        <Body width="108" height="180" density="40" />
+        <Holdable selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" PickingTime="10.0" aimpos="65,-10" handle1="0,0" attachable="true" aimable="false">
+            <StatusEffect type="OnActive" target="Character" />
+        </Holdable>
+        <Fabricator canbeselected="true" powerconsumption="50.0" msg="ItemMsgInteractSelect" fabricationspeed="5">
+            <GuiFrame relativesize="0.4,0.45" style="ItemUI" anchor="Center" />
+            <poweronsound file="Content/Items/PowerOnLight1.ogg" range="600" loop="false" />
+            <StatusEffect type="OnContained" target="This" setvalue="true" canbeselected="false" />
+            <StatusEffect type="OnNotContained" target="This" setvalue="true" canbeselected="true" />
+        </Fabricator>
+        <ConnectionPanel selectkey="Action" canbeselected="true" hudpriority="10" msg="ItemMsgRewireScrewdriver">
+            <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+            <RequiredSkill identifier="electrical" level="30" />
+            <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand">
+                <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+                <Explosion range="100.0" stun="0" force="5.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+                <Affliction identifier="stun" strength="5" />
+                <Affliction identifier="burn" strength="5" />
+            </StatusEffect>
+            <RequiredItem items="screwdriver" type="Equipped" />
+            <input name="power_in" displayname="connection.powerin" />
+        </ConnectionPanel>
+        <ItemContainer capacity="5" canbeselected="true" hideitems="true" slotsperrow="5" uilabel="" allowuioverlap="true">
+            <StatusEffect type="OnContained" target="This" setvalue="true" drawinventory="false" />
+            <StatusEffect type="OnNotContained" target="This" setvalue="true" drawinventory="true" />
+        </ItemContainer>
+        <ItemContainer capacity="1" canbeselected="true" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true">
+            <StatusEffect type="OnContained" target="This" setvalue="true" drawinventory="false" />
+            <StatusEffect type="OnNotContained" target="This" setvalue="true" drawinventory="true" />
+        </ItemContainer>
+    </Item>
+</Items>

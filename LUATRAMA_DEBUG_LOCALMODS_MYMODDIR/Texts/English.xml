@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+    <entityname.pomegrenadeextractfast>Xenobiotic Regenerator "Red Spectrum"</entityname.pomegrenadeextractfast>
+    <entitydescription.pomegrenadeextractfast>Highly concentrated stabilized extract of the explosive pomegranate. Triggers accelerated tissue regeneration, yet carries a risk of acute hypoxic syndrome.</entitydescription.pomegrenadeextractfast>
+
+    <entityname.pomegrenadeextractveryfast>Emergency Cellular Reparation Agent</entityname.pomegrenadeextractveryfast>
+    <entitydescription.pomegrenadeextractveryfast>Experimental bioactive compound. Ensures instantaneous wound closure, but induces critical oxygen depletion in the circulatory system.</entitydescription.pomegrenadeextractveryfast>
+
+    <entityname.uniregenbooster>Regeneration Booster "Afterburn-M"</entityname.uniregenbooster>
+    <entitydescription.uniregenbooster>Emergency metabolic accelerator affecting muscle fibers and epithelial tissue. Side effects include lethal hypoxia and temporary neuromuscular blockade.</entitydescription.uniregenbooster>
+</infotexts>

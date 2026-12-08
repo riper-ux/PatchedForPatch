@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+    <entityname.pomegrenadeextractfast>Ксенобиотический регенератор «Красный спектр»</entityname.pomegrenadeextractfast>
+    <entitydescription.pomegrenadeextractfast>Высококонцентрированный стабилизированный экстракт взрывного граната. Инициирует ускоренные тканевые процессы, однако сопряжён с острым гипоксическим синдромом.</entitydescription.pomegrenadeextractfast>
+
+    <entityname.pomegrenadeextractveryfast>Препарат экстренной клеточной репарации</entityname.pomegrenadeextractveryfast>
+    <entitydescription.pomegrenadeextractveryfast>Экспериментальное биоактивное вещество. Обеспечивает молниеносное закрытие ран, но провоцирует критический кислородный дефицит в кровеносной системе.</entitydescription.pomegrenadeextractveryfast>
+
+    <entityname.uniregenbooster>Стимулятор регенерации «Форсаж-М»</entityname.uniregenbooster>
+    <entitydescription.uniregenbooster>Аварийный метаболический ускоритель, воздействующий на мышечные волокна и эпителий. Побочные эффекты: летальная гипоксия и временная нейромоторная блокада.</entitydescription.uniregenbooster>
+</infotexts>
